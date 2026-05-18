@@ -11,7 +11,7 @@ import com.policiapenal.agendador_tarefas.Business.DTO.UsuarioDTO;
 @FeignClient(name="usuario",url = "${usuario.url}")
 public interface UsuarioClient {
 	
-	@GetMapping
+	@GetMapping("/usuario")
 	UsuarioDTO listarUsuarioEmail(@RequestParam("email") String  email, @RequestHeader("Authorization") String token );
 		
 	
